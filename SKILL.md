@@ -1,6 +1,6 @@
 ---
 name: family-history-planning
-description: Provides assistance with planning family history and genealogy research projects.
+description: Genealogy research help: plan research on an ancestor, write Evidence Explained citations, resolve conflicting records with the Genealogical Proof Standard, and keep research logs.
 ---
 
 # Family History Research Planning Skill
@@ -53,7 +53,7 @@ Guide researchers through creating structured research plans that incorporate pr
 5. Create timeline with milestones
 6. Establish success criteria and proof requirements
 
-**Output:** Create a research plan document using the template in `assets/templates/research-plan-template.md` (simplified for practical use). For detailed guidance, examples, and checklists, refer to `assets/templates/research-plan-guidance.md`
+**Output:** Create a research plan document using the template in `assets/templates/research-plan-template.md` (simplified for practical use). For detailed guidance, examples, and checklists, refer to `references/research-plan-guidance.md`
 
 ### 2. Citation Creation
 
@@ -142,7 +142,7 @@ Document research activities systematically to avoid duplication and track progr
 - Evidence analysis and reliability notes
 - Next steps and follow-up actions
 
-**Output:** Research log entry using template in `assets/templates/research-log-template.md`
+**Output:** Research log entry using template in `assets/templates/research-log-template.md`. For detailed guidance and examples, refer to `references/research-log-guidance.md`
 
 ## Default Workflow: Start Every Research Request This Way
 
@@ -282,9 +282,9 @@ For detailed guidance on specific topics, load these reference files as needed:
 - `references/evidence-evaluation.md` - Detailed frameworks for conflict resolution
 - `references/research-strategies.md` - Advanced research methodologies
 - `references/gps-guidelines.md` - Genealogical Proof Standard detailed requirements
-- `research-log-guidance.md` - Comprehensive guidance with examples and best practices
-- `research-plan-guidance.md` - Comprehensive guidance with examples and best practices
-- 
+- `references/research-log-guidance.md` - Comprehensive research log guidance with examples and best practices
+- `references/research-plan-guidance.md` - Comprehensive research plan guidance with examples and best practices
+
 ## Templates
 
 Output templates are available in `assets/templates/`:

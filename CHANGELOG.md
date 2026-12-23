@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- SKILL.md now points to the guidance files at their `references/` location (moved in v1.0.5)
+- Research Logging section links to `references/research-log-guidance.md`
+
+### Changed
+- Broadened the skill description so it triggers for citations, evidence conflicts and research logs, not only planning
+
 ## [1.0.5] - 2025-10-21
 
 ### Changed
